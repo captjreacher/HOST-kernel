@@ -8,9 +8,9 @@ This index is the onboarding map for the HOST governance framework.
 | --- | --- |
 | Originating Objective | OBJ-006 |
 | Status | Governance Baseline Approved |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-29 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-001](taxonomy/taxonomy-registry.md), [OBJ-002](kernel/operating-model.md), [HOST-0](architecture/system-architecture.md), [OBJ-003](services/registry-service-specification.md), [OBJ-004](context/context-domain-model.md), [OBJ-005](lifecycle/ecosystem-state-machine.md), [ADR-005](architecture/ADR-005-context-persistence-api-boundary.md), [ADR-006](architecture/ADR-006-application-layer-architecture-baseline.md), [ADR-007](architecture/ADR-007-transport-adapter-architecture-baseline.md), [ADR-008](architecture/ADR-008-integration-layer-architecture-baseline.md) |
 
@@ -45,6 +45,7 @@ This index is the onboarding map for the HOST governance framework.
 | [repository ownership](taxonomy/repository-ownership.md) | Responsibility boundaries |
 | [traceability model](taxonomy/traceability-model.md) | Lineage through the ecosystem |
 | [naming conventions](taxonomy/naming-conventions.md) | Canonical naming rules |
+| [Risk-proportionate governance](kernel/risk-proportionate-governance.md) | Admission, authority, evidence and completion requirements |
 | [kernel request lifecycle](kernel/request-lifecycle.md) | Request progression through governance |
 | [kernel objective allocation](kernel/objective-allocation.md) | Objective assignment rules |
 | [kernel decision framework](kernel/decision-framework.md) | Decision governance rules |
@@ -58,7 +59,7 @@ This index is the onboarding map for the HOST governance framework.
 | [transport layer architecture](architecture/transport-layer.md) | Canonical Transport Layer and runtime-edge packages, including runtime contracts and bootstrap composition above the frozen API Host protocol |
 | [runtime architecture](architecture/runtime-architecture.md) | Canonical runtime composition stack including the implemented Integration Foundation, event foundation, workflow runtime, execution runtime, and durable execution state layer above runtime composition |
 | [integration layer architecture](architecture/integration-layer.md) | HOST-4 boundary and implementation foundation for reusable external integrations above runtime composition and below products, including durable execution state and recovery |
-| [integration platform](architecture/integration-platform.md) | Canonical HOST-4 platform baseline covering package responsibilities, execution flow, event flow, persistence flow, recovery flow, and Hermes readiness |
+| [integration platform](architecture/integration-platform.md) | Canonical HOST-4 platform baseline covering package responsibilities, execution flow, event flow, persistence flow and recovery flow; historical integration baseline, no required operator runtime adoption |
 | [event architecture](architecture/event-architecture.md) | Canonical immutable event model, event registry, publication contracts, and workflow trigger primitives for future integrations |
 | [workflow architecture](architecture/workflow-architecture.md) | Canonical workflow definitions, registry, execution context/state, and deterministic lifecycle contracts for future integrations |
 | [execution architecture](architecture/execution-architecture.md) | Canonical execution instances, registry, dispatch coordination, context propagation, durable state persistence, and deterministic recovery contracts for future integrations |

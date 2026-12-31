@@ -6,9 +6,9 @@
 | --- | --- |
 | Originating Objective | OBJ-002 |
 | Status | Canonical |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](../constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-002](operating-model.md), [OBJ-003](../services/registry-service-specification.md), [request-lifecycle](request-lifecycle.md), [objective-allocation](objective-allocation.md), [governance-workflow](governance-workflow.md), [validation-framework](validation-framework.md), [context-refresh](context-refresh.md), [operating-principles](operating-principles.md), [ai-operating-rules](ai-operating-rules.md) |
 
@@ -36,7 +36,7 @@ The decision framework defines what kind of governance action a request needs be
 
 ## Approval Gates
 
-Before implementation, the request must clear the required gates in order:
+Before governed implementation, classify the actual effect under the [risk standard](risk-proportionate-governance.md) and clear all applicable determinations. Reference existing accepted decision/evidence for unchanged scope; no new gate is required solely to repeat an established decision.
 
 1. Objective confirmed or allocated
 2. Decision path identified
@@ -48,6 +48,6 @@ Before implementation, the request must clear the required gates in order:
 
 ## Decision Rule
 
-If the request changes a lasting operating rule, boundary, or governance principle, the change belongs in an ADR.
+If the request changes a lasting operating rule, boundary, or governance principle, the change belongs in an ADR. Apply the highest applicable risk class and retain stricter existing domain or release requirements.
 
 If the request only changes sequencing or timing, the change belongs in Roadmap governance.

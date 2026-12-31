@@ -44,15 +44,4 @@ Kernel 0.1 does not include:
 
 ## Core Rule
 
-Every request must enter the ecosystem through the Kernel.
-
-That means the request must be:
-
-- identified
-- classified
-- allocated
-- reviewed
-- validated
-- refreshed into CONTEXT
-
-Only after those steps may implementation be approved.
+The Kernel establishes applicable authority for governed implementation. Reversible intake may precede allocation; governed work references an approved Objective and preserves required state transitions. Classify risk and apply proportionate approval, validation and completion evidence as specified by the [risk standard](risk-proportionate-governance.md).

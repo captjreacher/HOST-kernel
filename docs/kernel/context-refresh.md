@@ -6,9 +6,9 @@
 | --- | --- |
 | Originating Objective | OBJ-002 |
 | Status | Canonical |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | CONTEXT |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](../constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-002](operating-model.md), [OBJ-003](../services/registry-service-specification.md), [request-lifecycle](request-lifecycle.md), [objective-allocation](objective-allocation.md), [decision-framework](decision-framework.md), [governance-workflow](governance-workflow.md), [validation-framework](validation-framework.md), [operating-principles](operating-principles.md), [ai-operating-rules](ai-operating-rules.md) |
 
@@ -32,7 +32,7 @@ Completed work may update:
 
 CONTEXT must reflect the validated state, not the proposed state.
 
-Only validated and accepted outcomes are recorded as canonical ecosystem knowledge.
+Only validated and accepted outcomes are recorded as canonical ecosystem knowledge. Proposed or uncertain facts remain explicitly marked as such; absence of a change to accepted facts does not require a separate refresh artefact.
 
 ## Refresh Workflow
 
