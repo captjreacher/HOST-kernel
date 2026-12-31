@@ -6,15 +6,15 @@
 | --- | --- |
 | Originating Objective | OBJ-002 |
 | Status | Canonical |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](../constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-002](operating-model.md), [OBJ-003](../services/registry-service-specification.md), [OBJ-005](../lifecycle/ecosystem-state-machine.md), [objective-allocation](objective-allocation.md), [decision-framework](decision-framework.md), [governance-workflow](governance-workflow.md), [validation-framework](validation-framework.md), [context-refresh](context-refresh.md), [operating-principles](operating-principles.md), [ai-operating-rules](ai-operating-rules.md) |
 
 ## Purpose
 
-This document defines the canonical lifecycle for every request entering the HOST ecosystem.
+This document defines the canonical lifecycle for governed work. Reversible intake may precede Objective allocation; it cannot enter an implementation state without applicable authority.
 
 ## Lifecycle
 
@@ -63,4 +63,4 @@ Request
 
 No stage may be skipped if it applies to the request.
 
-If a stage is not applicable, the skip must be explicitly justified in the governance record.
+If a stage is not applicable, record the reason. For work within existing approved scope, prior architecture and decision records may satisfy applicable unchanged stages by reference. The [risk standard](risk-proportionate-governance.md) governs evidence depth. No object-state shortcut, automatic approval or implied production authorization is permitted.

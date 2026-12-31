@@ -6,9 +6,9 @@
 | --- | --- |
 | Originating Objective | OBJ-005 |
 | Status | Canonical |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](../constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-001](../taxonomy/taxonomy-registry.md), [OBJ-002](../kernel/operating-model.md), [OBJ-003](../services/registry-service-specification.md), [OBJ-004](../context/context-domain-model.md), [ADR-001](../architecture/ADR-001-ecosystem-taxonomy-and-numbering.md), [ADR-002](../architecture/ADR-002-host-kernel-operating-model.md) |
 
@@ -188,5 +188,5 @@ OBJ-002 defines the request lifecycle.
 
 OBJ-005 defines the object-level lifecycle rules that sit underneath that request lifecycle.
 
-The request lifecycle determines when work may advance.
+The request lifecycle determines when work may advance. Existing approved scope and evidence may satisfy an applicable unchanged admission condition under the [risk standard](../kernel/risk-proportionate-governance.md). No new state transition or ownership exception is introduced.
 The state machine determines how each governed object may advance.

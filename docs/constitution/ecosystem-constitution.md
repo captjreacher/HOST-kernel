@@ -6,9 +6,9 @@
 | --- | --- |
 | Objective | OBJ-000 |
 | Status | Approved |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](ecosystem-constitution.md) |
 | Related documents | [OBJ-001](../taxonomy/taxonomy-registry.md), [OBJ-002](../kernel/operating-model.md), [OBJ-003](../services/registry-service-specification.md), [OBJ-004](../context/context-domain-model.md), [OBJ-005](../lifecycle/ecosystem-state-machine.md), [ADR-001](../architecture/ADR-001-ecosystem-taxonomy-and-numbering.md), [ADR-002](../architecture/ADR-002-host-kernel-operating-model.md) |
 
@@ -18,7 +18,7 @@ Canonical entry point for the HOST governance framework.
 
 This document is the executive summary for the HOST ecosystem.
 
-It exists to give humans and AI agents a single place to start before any governance, planning, knowledge, delivery, or implementation work begins.
+It provides a single governance entry point. Reversible intake and research may establish scope before an Objective is confirmed; governed implementation requires approved scope.
 
 It does not replace the lower-level canonical documents. It points to them.
 
@@ -121,7 +121,7 @@ It defines:
 - One repository owns one responsibility boundary.
 - One Objective governs one traceable path of work.
 - One downstream artefact must be linkable to its origin.
-- No implementation begins before governance is complete.
+- Applicable authority precedes implementation. Previously approved scope may cover routine work; new boundaries, high-impact changes and external commitments require the applicable decision and release gates per the [Risk-proportionate governance standard](../kernel/risk-proportionate-governance.md).
 - No repository may redefine a canonical term from OBJ-001.
 - No governance decision may contradict OBJ-002.
 - No document may introduce a new canonical source when an existing one already exists.
@@ -157,7 +157,7 @@ Request
 
 The minimum traceability set is defined by OBJ-001 and the traceability model it references.
 
-Every constitution-level artefact must preserve:
+Every constitution-level artefact must preserve (using linked existing records rather than duplicating them):
 
 - the originating Objective ID
 - the governing Decision or ADR reference

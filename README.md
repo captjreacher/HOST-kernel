@@ -12,7 +12,7 @@
 | Constitution | [OBJ-000](docs/constitution/ecosystem-constitution.md) |
 | Related documents | [docs/index.md](docs/index.md), [docs/constitution/ecosystem-constitution.md](docs/constitution/ecosystem-constitution.md), [docs/taxonomy/taxonomy-registry.md](docs/taxonomy/taxonomy-registry.md), [docs/kernel/operating-model.md](docs/kernel/operating-model.md), [docs/architecture/package-dependency-graph.md](docs/architecture/package-dependency-graph.md) |
 
-HOST-kernel is the Platform Kernel runtime for the MGRNZ ecosystem platform.
+HOST-kernel owns the constitutional Control Plane and reusable kernel contracts/packages for the ecosystem. The documented package baseline is not evidence that every product uses a universal HOST runtime; adoption is established per product by implementation and deployment evidence.
 
 Current release: Kernel 1.10 with the HOST-2 execution layer frozen, HOST-3 functionally complete through runtime composition, HOST-4E implemented as the Integration Foundation, HOST-4.6 implemented as the canonical event model foundation, HOST-4.7 implemented as the canonical workflow runtime foundation, HOST-4.8 implemented as the canonical execution runtime foundation, HOST-4.9 implemented as the durable execution state foundation, HOST-4.10 frozen as the Integration Platform Release Baseline, and HOST-4.5 validated through the first MCP integration runtime.
 
@@ -30,7 +30,7 @@ The canonical governance entry point for the ecosystem is [docs/constitution/eco
 
 The canonical governance source for the ecosystem is [docs/taxonomy/taxonomy-registry.md](docs/taxonomy/taxonomy-registry.md), supported by [ADR-001](docs/architecture/ADR-001-ecosystem-taxonomy-and-numbering.md).
 
-The canonical operating model for governance is [docs/kernel/operating-model.md](docs/kernel/operating-model.md), supported by [ADR-002](docs/architecture/ADR-002-host-kernel-operating-model.md).
+The canonical operating model for governance is [docs/kernel/operating-model.md](docs/kernel/operating-model.md), supported by [ADR-002](docs/architecture/ADR-002-host-kernel-operating-model.md) and the [risk-proportionate governance standard](docs/kernel/risk-proportionate-governance.md).
 
 It is not a product.
 

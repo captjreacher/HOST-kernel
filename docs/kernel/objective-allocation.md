@@ -6,15 +6,15 @@
 | --- | --- |
 | Originating Objective | OBJ-002 |
 | Status | Canonical |
-| Version | 1.0 |
+| Version | 1.1 |
 | Owner | HOST |
-| Last reviewed | 2026-06-28 |
+| Last reviewed | 2026-12-31 |
 | Constitution | [OBJ-000](../constitution/ecosystem-constitution.md) |
 | Related documents | [OBJ-002](operating-model.md), [OBJ-003](../services/registry-service-specification.md), [request-lifecycle](request-lifecycle.md), [decision-framework](decision-framework.md), [governance-workflow](governance-workflow.md), [validation-framework](validation-framework.md), [context-refresh](context-refresh.md), [operating-principles](operating-principles.md), [ai-operating-rules](ai-operating-rules.md) |
 
 ## Purpose
 
-Objective allocation ensures every request has a unique, traceable governing Objective before work begins.
+Objective allocation ensures every request has a unique, traceable governing Objective before governed implementation begins.
 
 ## Canonical Authority
 
@@ -34,7 +34,7 @@ The constitutional objectives `OBJ-000` through `OBJ-006` are seeded as approved
 - Allocate the next available Objective only when required.
 - Maintain uniqueness across the ecosystem.
 - Prevent duplicate Objectives.
-- Establish traceability before work begins.
+- Establish traceability before governed implementation. Reversible intake may determine overlap; link an existing approved Objective where scope is covered. New Objectives retain all existing allocation and approval rules.
 
 ## Naming Convention
 
